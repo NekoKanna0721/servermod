@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "myservermod",
+  "version": "${version}",
+  "name": "MyServerMod",
+  "description": "服务器核心 Mod",
+  "authors": ["Kanna0721"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/myservermod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.myserver.myservermod.Myservermod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
